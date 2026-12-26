@@ -19,6 +19,7 @@ on:
         - twrp-6.0
         - twrp-5.1
         - twrp-4.4-deprecated
+        - twrp-3.3
       DEVICE_TREE:
         description: 'Custom Recovery Tree' # Your already made Device Tree for TWRP
         required: true
@@ -78,7 +79,7 @@ jobs:
         echo "Build Target: ${{ github.event.inputs.BUILD_TARGET }}image"
 
     - name: Cleanup
-      uses: rokibhasansagar/slimhub_actions@main
+      uses: rokibhasansagar/jlumbroso/free-disk-space@main
       
     - name: Set Swap Space
       uses: pierotofy/set-swap-space@master
