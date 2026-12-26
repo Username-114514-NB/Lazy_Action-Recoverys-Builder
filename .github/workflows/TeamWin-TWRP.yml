@@ -79,7 +79,7 @@ jobs:
         echo "Build Target: ${{ github.event.inputs.BUILD_TARGET }}image"
 
     - name: Cleanup
-      uses: rokibhasansagar/jlumbroso/free-disk-space@main
+      uses: rokibhasansagar/jlumbroso@main
       
     - name: Set Swap Space
       uses: pierotofy/set-swap-space@master
