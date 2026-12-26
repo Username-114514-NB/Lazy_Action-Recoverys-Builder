@@ -31,11 +31,11 @@ on:
       DEVICE_PATH:
         description: 'Specify your Device Path' # As is, just like your DEVICE_PATH in your BoardConfig.mk
         required: true
-        default: 'device/hikmicro/HM-TJ61-3AF'
+        default: 'device/samsung/g3559'
       DEVICE_NAME:
         description: 'Specify your Device Codename' # As is, just like your PRODUCT_DEVICE in your device tree.
         required: true
-        default: 'HM_TJ61_3AF'
+        default: 'omni_g3559'
       BUILD_TARGET:
         description: 'Specify your Build Target' # Pick among boot, recovery and vendor_boot
         required: true
@@ -79,7 +79,7 @@ jobs:
         echo "Build Target: ${{ github.event.inputs.BUILD_TARGET }}image"
 
     - name: Cleanup
-      uses: rokibhasansagar/jlumbroso@main
+      uses: jlumbroso/free-disk-space@main
       
     - name: Set Swap Space
       uses: pierotofy/set-swap-space@master
